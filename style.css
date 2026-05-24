@@ -1,0 +1,47 @@
+body{
+    background:#FF6B9A;
+    color:black;
+    padding:20px;
+    
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    border: 2px solid #F3D6DF;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 200;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    margin-top:10px;
+    font-size:18px;
+}
+
+.money{
+    color:red;
+    font-weight: bold;
+}
+.firstbox{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
+    font-weight: lighter;
+}
+.box:hover{
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+.expense{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.pig{
+    font-size: 50px;
+}
